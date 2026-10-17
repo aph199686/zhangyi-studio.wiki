@@ -1,5 +1,6 @@
-Welcome to the zhangyi-studio wiki!
 # 张翼（Spread the Pinions）Wiki
+
+> [English version](Home-EN) ｜ 中文版（本页）
 
 游戏设计陪练：九个游戏设计 skill ＋ 一个本地工作台。你给它方向，它反复告诉你「可以做什么、**不做什么**、先验证什么」。
 
